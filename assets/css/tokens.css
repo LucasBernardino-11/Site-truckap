@@ -1,0 +1,86 @@
+/* ==========================================================================
+   Truckap — Design tokens
+   Paleta derivada do logotipo (laranja #FB8636 e grafite #1F1F1F),
+   ampliada com tons de aço para o segmento industrial.
+   ========================================================================== */
+
+@font-face {
+  font-family: "Archivo";
+  src: url("../fonts/archivo-var-latin.woff2") format("woff2");
+  font-weight: 100 900;
+  font-stretch: 62% 125%;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA,
+    U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191,
+    U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+:root {
+  /* Cor: marca */
+  --laranja: #fb8636;          /* exato do logotipo */
+  --laranja-700: #b4530e;      /* texto laranja sobre fundo claro (AA 5.0:1) */
+  --laranja-100: #fff1e6;
+
+  /* Cor: grafite e aço */
+  --grafite-900: #1e2225;
+  --grafite-800: #2a2f33;
+  --grafite-700: #3a4045;
+  --aco-600: #5e6a74;          /* texto secundário sobre claro (AA 5.5:1) */
+  --aco-400: #9aa5ae;          /* texto secundário sobre grafite (AA 6.4:1) */
+  --aco-300: #c3cad0;
+  --aco-200: #dde2e6;
+  --aco-100: #eceff1;
+  --papel: #f3f5f6;
+  --branco: #ffffff;
+
+  /* Cor: feedback */
+  --erro: #c4361c;
+  --sucesso: #2f7d4f;
+
+  /* Tipografia: uma família, larguras distintas.
+     Expandida (125) ecoa as letras largas do logotipo. */
+  --fonte: "Archivo", "Helvetica Neue", Arial, sans-serif;
+  --largura-display: 125%;
+  --largura-titulo: 112%;
+  --largura-texto: 100%;
+  --largura-dado: 88%;
+
+  /* Escala tipográfica (base 17px, razão ~1.25 com saltos de display) */
+  --t-xs: 0.8125rem;   /* 13 */
+  --t-sm: 0.9375rem;   /* 15 */
+  --t-base: 1.0625rem; /* 17 */
+  --t-md: 1.25rem;     /* 20 */
+  --t-lg: 1.5625rem;   /* 25 */
+  --t-xl: clamp(1.75rem, 1.2rem + 1.8vw, 2.5rem);
+  --t-2xl: clamp(2.125rem, 1.3rem + 2.9vw, 3.5rem);
+  --t-display: clamp(2.6rem, 1.2rem + 5.4vw, 6rem);
+  --t-numeral: clamp(2.75rem, 2rem + 2.4vw, 4rem);
+
+  /* Espaço (múltiplos de 8) */
+  --s-1: 0.25rem;
+  --s-2: 0.5rem;
+  --s-3: 0.75rem;
+  --s-4: 1rem;
+  --s-5: 1.5rem;
+  --s-6: 2rem;
+  --s-7: 3rem;
+  --s-8: 4rem;
+  --s-9: 6rem;
+  --s-10: 8rem;
+
+  /* Layout */
+  --largura-max: 84rem;
+  --margem: clamp(1.25rem, 4vw, 3rem);
+  --altura-header: 4.5rem;
+
+  /* Forma: cantos quase retos; raio maior só onde o toque pede */
+  --raio-1: 2px;
+  --raio-2: 4px;
+
+  /* Movimento */
+  --ease-carga: cubic-bezier(0.22, 1.12, 0.36, 1); /* assenta com leve folga, como carga no cabo */
+  --ease-saida: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --dur-curta: 160ms;
+  --dur-media: 320ms;
+}
